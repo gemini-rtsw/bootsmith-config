@@ -24,6 +24,15 @@
     "subnet_mask": "255.255.255.0",
     "tftp_retry": "05"
   },
+  "deploy": {
+    "el": "el9",
+    "github": "gemini-rtsw/scs_mk",
+    "install_path": "/gem_base/epics/ioc/scs_mk",
+    "package": "scs_mk",
+    "repo": "http://mkoswgdkr-lv1:8081/rpm-repo/",
+    "server": "mkotcsboot-lv1",
+    "workflow": "ci.yml"
+  },
   "loader_hint": "ppcbug",
   "name": "MKO-PROD-SCS-new-bootserver",
   "notes": "Boots scs_mk from the nfsv2 boot server mkotcsbootv2-lv1 (10.2.2.145), path /gem_base/epics/ioc/scs_mk where the RPM installs, instead of mkortnfs-lv1 (10.2.71.30) /gem_prod. Rollback: MKO-PROD-SCS.",

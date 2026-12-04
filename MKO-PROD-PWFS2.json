@@ -13,6 +13,13 @@
     "unit_number": "0",
     "user": "gemvx"
   },
+  "deploy": {
+    "github": "gemini-rtsw/pwfs",
+    "install_path": "/gemini/epics3.13.4/pwfs/pwfs",
+    "package": "pwfs",
+    "server": "pisces-control",
+    "workflow": "ci.yml"
+  },
   "loader_hint": "vxworks",
   "name": "MKO-PROD-PWFS2",
   "notes": "",

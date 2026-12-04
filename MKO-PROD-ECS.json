@@ -1,0 +1,31 @@
+{
+  "banners": {},
+  "boot_params": {
+    "argument_file_name": "/gem_prod/epics/ioc/ecs_mk/stecs",
+    "boot_file_name": "/gem_prod/epics/ioc/ecs_mk/ecs.boot",
+    "client_ip": "10.2.2.101",
+    "gateway_ip": "10.2.2.1",
+    "server_ip": "10.2.71.30",
+    "subnet_mask": "255.255.0.0"
+  },
+  "deploy": {
+    "el": "el8",
+    "github": "gemini-rtsw/ecs_mk",
+    "install_path": "/gem_base/epics/ioc/ecs_mk",
+    "package": "ecs_mk",
+    "repo": "http://mkoswgdkr-lv1:8081/rpm-repo/",
+    "server": "mkorpmfs-lv1"
+  },
+  "loader_hint": "ppcbug",
+  "name": "MKO-PROD-ECS",
+  "notes": "Boot settings as the crate printed them at its 2 Dec 2026 14:22 boot (serial console log, mkocomprm/ecs). Only those fields are set; the others are left as they are on the crate. ecs_mk is installed on mkorpmfs-lv1 into /gem_base, which is /gem_prod on mkortnfs-lv1 (10.2.71.30).",
+  "prompts": {},
+  "system": "ECS",
+  "terminal_servers": [
+    {
+      "host": "10.2.4.109",
+      "name": "production",
+      "port": 2304
+    }
+  ]
+}

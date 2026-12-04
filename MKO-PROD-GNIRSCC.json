@@ -17,6 +17,13 @@
     "unit_number": "0",
     "user": "gemvx"
   },
+  "deploy": {
+    "github": "gemini-rtsw/gnirscc",
+    "install_path": "/gemini/GEM5/gnirs/CC/CC",
+    "package": "gnirscc",
+    "server": "pisces-control",
+    "workflow": "ci.yml"
+  },
   "loader_hint": "vxworks",
   "name": "MKO-PROD-GNIRSCC",
   "notes": "",

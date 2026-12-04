@@ -24,6 +24,15 @@
     "subnet_mask": "255.255.255.0",
     "tftp_retry": "05"
   },
+  "deploy": {
+    "el": "el8",
+    "github": "gemini-rtsw/mcs_mk",
+    "install_path": "/gem_base/epics/ioc/mcs_mk",
+    "package": "mcs_mk",
+    "repo": "http://mkoswgdkr-lv1:8081/rpm-repo/",
+    "server": "mkorpmfs-lv1",
+    "workflow": "ci.yml"
+  },
   "loader_hint": "ppcbug",
   "name": "MKO-PROD-MCS",
   "notes": "",

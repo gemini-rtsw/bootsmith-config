@@ -17,6 +17,15 @@
     "unit_number": "0",
     "user": "gemvx"
   },
+  "deploy": {
+    "el": "el9",
+    "github": "gemini-rtsw/gnirscc",
+    "install_path": "/gemini/GEM5/gnirs/CC/CC",
+    "package": "gnirscc",
+    "repo": "http://mkoswgdkr-lv1:8081/rpm-repo/",
+    "server": "mkotcsboot-lv1",
+    "workflow": "ci.yml"
+  },
   "loader_hint": "vxworks",
   "name": "MKO-PROD-GNIRSCC-new-bootserver",
   "notes": "",

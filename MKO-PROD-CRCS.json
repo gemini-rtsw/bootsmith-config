@@ -24,6 +24,13 @@
     "subnet_mask": "255.255.255.0",
     "tftp_retry": "05"
   },
+  "deploy": {
+    "el": "el8",
+    "install_path": "/gem_base/epics/ioc/crcs_mk",
+    "package": "crcs_mk",
+    "repo": "http://mkoswgdkr-lv1:8081/rpm-repo/",
+    "server": "mkorpmfs-lv1"
+  },
   "loader_hint": "ppcbug",
   "name": "MKO-PROD-CRCS",
   "notes": "",

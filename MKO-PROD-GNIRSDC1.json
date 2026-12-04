@@ -14,6 +14,13 @@
     "unit_number": "0",
     "user": "gemvx"
   },
+  "deploy": {
+    "github": "gemini-rtsw/gnirsdc",
+    "install_path": "/gemini/epics3.13.4/gnirs/DC/DC/ppc",
+    "package": "gnirsdc-1-vme",
+    "server": "pisces-control",
+    "workflow": "ci.yml"
+  },
   "loader_hint": "vxworks",
   "name": "MKO-PROD-GNIRSDC1",
   "notes": "",
