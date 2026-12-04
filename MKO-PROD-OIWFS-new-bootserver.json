@@ -14,6 +14,15 @@
     "unit_number": "0",
     "user": "gemvx"
   },
+  "deploy": {
+    "el": "el9",
+    "github": "gemini-rtsw/oiwfs",
+    "install_path": "/gemini/epics3.13.4/oiwfs/oiwfs",
+    "package": "oiwfs",
+    "repo": "http://mkoswgdkr-lv1:8081/rpm-repo/",
+    "server": "mkotcsboot-lv1",
+    "workflow": "ci.yml"
+  },
   "loader_hint": "vxworks",
   "name": "MKO-PROD-OIWFS-new-bootserver",
   "notes": "",

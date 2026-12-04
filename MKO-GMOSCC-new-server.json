@@ -17,6 +17,15 @@
     "unit_number": "0",
     "user": "gemvx"
   },
+  "deploy": {
+    "el": "el9",
+    "github": "gemini-rtsw/gmoscc",
+    "install_path": "/gemini/GEM8.6/gmos/gmos",
+    "package": "gmoscc",
+    "repo": "http://mkoswgdkr-lv1:8081/rpm-repo/",
+    "server": "mkotcsboot-lv1",
+    "workflow": "ci.yml"
+  },
   "loader_hint": "vxworks",
   "name": "MKO-GMOSCC-new-server",
   "notes": "",
