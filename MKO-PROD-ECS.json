@@ -14,7 +14,8 @@
     "install_path": "/gem_base/epics/ioc/ecs_mk",
     "package": "ecs_mk",
     "repo": "http://mkoswgdkr-lv1:8081/rpm-repo/",
-    "server": "mkorpmfs-lv1"
+    "server": "mkorpmfs-lv1",
+    "workflow": "ci.yml"
   },
   "loader_hint": "ppcbug",
   "name": "MKO-PROD-ECS",
