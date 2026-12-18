@@ -1,0 +1,32 @@
+{
+  "banners": {},
+  "boot_params": {
+    "cipa": "10.2.2.106",
+    "file": "/gem_sw/prod/redirector/pcs-mk-ioc",
+    "gipa": "10.2.2.1",
+    "nfsmount": "10.2.2.145:/gem_sw:/gem_sw",
+    "sipa": "10.2.2.145",
+    "snma": "255.255.255.0"
+  },
+  "deploy": {
+    "el": "el9",
+    "github": "gemini-rtsw/pcs_mk",
+    "install_path": "/gem_sw/prod/R3.14.12.8/ioc/pcs/mk",
+    "package": "pcs-mk-ioc",
+    "repo": "http://mkoswgdkr-lv1:8081/rpm-repo/",
+    "server": "mkotcsboot-lv1",
+    "workflow": "ci.yml"
+  },
+  "loader_hint": "motload",
+  "name": "MKO-PROD-PCS-new-bootserver",
+  "notes": "Boots pcs-mk-ioc from the nfsv2 boot server mkotcsbootv2-lv1 (10.2.2.145) instead of mkortprd-lv2 (10.2.71.12): only mot-/dev/enet0-sipa and epics-nfsmount change. Config still from 10.2.71.11:/gem_sw/etc/rtconfig. Rollback: MKO-PROD-PCS. Save gevShow output before the first push (REL-5084).",
+  "prompts": {},
+  "system": "PCS",
+  "terminal_servers": [
+    {
+      "host": "10.2.2.19",
+      "name": "production",
+      "port": 5003
+    }
+  ]
+}

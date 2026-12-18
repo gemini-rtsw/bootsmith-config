@@ -1,0 +1,23 @@
+{
+  "banners": {},
+  "boot_params": {
+    "cipa": "10.2.2.106",
+    "file": "/gem_sw/prod/redirector/pcs-mk-ioc",
+    "gipa": "10.2.2.1",
+    "nfsmount": "10.2.71.12:/gem_sw:/gem_sw",
+    "sipa": "10.2.71.12",
+    "snma": "255.255.255.0"
+  },
+  "loader_hint": "motload",
+  "name": "MKO-PROD-PCS",
+  "notes": "Production PCS (MVME6100, MOTLoad) booting from mkortprd-lv2 (10.2.71.12). Values from the 2026-12-02 boot in TED; the nfsmount GEV format is from the GS MOTLoad doc. Check against gevShow before the first push (REL-5084).",
+  "prompts": {},
+  "system": "PCS",
+  "terminal_servers": [
+    {
+      "host": "10.2.2.19",
+      "name": "production",
+      "port": 5003
+    }
+  ]
+}
