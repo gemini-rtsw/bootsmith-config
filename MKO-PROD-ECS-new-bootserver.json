@@ -1,0 +1,32 @@
+{
+  "banners": {},
+  "boot_params": {
+    "argument_file_name": "/gem_base/epics/ioc/ecs_mk/stecs",
+    "boot_file_name": "/gem_base/epics/ioc/ecs_mk/ecs.boot",
+    "client_ip": "10.2.2.101",
+    "gateway_ip": "10.2.2.1",
+    "server_ip": "10.2.2.145",
+    "subnet_mask": "255.255.0.0"
+  },
+  "deploy": {
+    "el": "el9",
+    "github": "gemini-rtsw/ecs_mk",
+    "install_path": "/gem_base/epics/ioc/ecs_mk",
+    "package": "ecs_mk",
+    "repo": "http://mkoswgdkr-lv1:8081/rpm-repo/",
+    "server": "mkotcsboot-lv1",
+    "workflow": "ci.yml"
+  },
+  "loader_hint": "ppcbug",
+  "name": "MKO-PROD-ECS-new-bootserver",
+  "notes": "Boots ecs_mk from the nfsv2 boot server mkotcsbootv2-lv1 (10.2.2.145), path /gem_base/epics/ioc/ecs_mk where the RPM installs, instead of mkortnfs-lv1 (10.2.71.30) /gem_prod. Other fields as MKO-PROD-ECS. Rollback: MKO-PROD-ECS. Needs on mkotcsboot-lv1: nfsv2-bootserver-tcs with the /gem_base subnet export (gemini-rtsw/nfsv2-bootserver#9) and an ecs_mk build that ships the ecs.boot and stecs links (gemini-rtsw/ecs_mk#5).",
+  "prompts": {},
+  "system": "ECS",
+  "terminal_servers": [
+    {
+      "host": "10.2.4.109",
+      "name": "production",
+      "port": 2304
+    }
+  ]
+}
